@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>11th & 12th Grade Writing Mastery: 25 Common Mistakes</title>
+  <!-- Load Tailwind CSS for responsive utility styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts (Merriweather for academic serif headings & Inter for clean UI) with crisp fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            serif: ['Merriweather', 'Georgia', 'Cambria', 'Times New Roman', 'serif'],
+          },
+          colors: {
+            paper: {
+              50: '#FDFCFB',
+              100: '#F8F6F1',
+              200: '#EFECE4',
+              300: '#E2DDD0',
+            },
+            ink: {
+              700: '#334155',
+              800: '#1E293B',
+              900: '#0F172A',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom editorial styling & smooth micro-interactions */
+    body {
+      background-color: #F8F6F1;
+      color: #1E293B;
+      -webkit-font-smoothing: antialiased;
+    }
+    .card-transition {
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-transition:hover {
+      transform: translateY(-2px);
+    }
+    /* Custom scrollbar for clean reading experience */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #EFECE4;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans selection:bg-amber-200 selection:text-ink-900">
+
+  <!-- Top Academic Header & Progress Dashboard -->
+  <header class="bg-ink-900 text-paper-50 border-b border-ink-800 sticky top-0 z-30 shadow-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <!-- Brand & Course Title -->
+        <div>
+          <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-400 mb-1">
+            <span>AP &amp; College Prep Rhetoric</span>
+            <span>•</span>
+            <span>Grades 11–12</span>
+          </div>
+          <h1 class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-white">
+            11th &amp; 12th Grade Writing Mastery
+          </h1>
+          <p class="text-slate-300 text-xs sm:text-sm mt-0.5">
+            25 Essential Pitfalls in Analytical, Argumentative &amp; Research Writing
+          </p>
+        </div>
+
+        <!-- Live Mastery & Quiz Progress Badges -->
+        <div class="flex flex-wrap items-center gap-3 bg-ink-800/90 px-4 py-2.5 rounded-xl border border-slate-700/80">
+          <div class="flex items-center gap-2 pr-3 border-r border-slate-700">
+            <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-sm" id="masteredCountBadge">
+              0
+            </div>
+            <div>
+              <div class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Rules Studied</div>
+              <div class="text-xs font-medium text-slate-200"><span id="masteredFraction">0 / 25</span> Mastered</div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <div class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-sm" id="quizScoreBadge">
+              0%
+            </div>
+            <div>
+              <div class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Practice Accuracy</div>
+              <div class="text-xs font-medium text-slate-200"><span id="quizScoreDetail">0 / 0</span> Correct</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mode Navigation Tabs -->
+      <nav class="flex gap-2 mt-4 pt-3 border-t border-slate-800" aria-label="Primary Modes">
+        <button id="tabGuide" onclick="switchMode('guide')"
+          class="flex-1 sm:flex-none px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center justify-center gap-2 transition-colors bg-amber-500 text-ink-950 shadow-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          <span>Teaching Guide (All 25)</span>
+        </button>
+
+        <button id="tabPractice" onclick="switchMode('practice')"
+          class="flex-1 sm:flex-none px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center justify-center gap-2 transition-colors text-slate-300 hover:text-white hover:bg-ink-800">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Interactive Practice Lab</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- ========================================================= -->
+    <!-- MODE 1: TEACHING GUIDE VIEW                               -->
+    <!-- ========================================================= -->
+    <section id="guideSection" class="space-y-6">
+      <!-- Filter & Search Controls -->
+      <div class="bg-paper-50 p-4 sm:p-5 rounded-2xl border border-paper-300 shadow-sm space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <!-- Category Filter Pills -->
+          <div class="flex flex-wrap gap-2" id="categoryFilters">
+            <button onclick="setGuideCategory('All')" data-cat="All"
+              class="cat-pill px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-ink-900 text-white transition">
+              All 25 Mistakes
+            </button>
+            <button onclick="setGuideCategory('Punctuation & Syntax')" data-cat="Punctuation & Syntax"
+              class="cat-pill px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-paper-200 text-ink-800 hover:bg-paper-300 transition">
+              Punctuation &amp; Syntax
+            </button>
+            <button onclick="setGuideCategory('Grammar & Mechanics')" data-cat="Grammar & Mechanics"
+              class="cat-pill px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-paper-200 text-ink-800 hover:bg-paper-300 transition">
+              Grammar &amp; Mechanics
+            </button>
+            <button onclick="setGuideCategory('Style & Clarity')" data-cat="Style & Clarity"
+              class="cat-pill px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-paper-200 text-ink-800 hover:bg-paper-300 transition">
+              Style &amp; Clarity
+            </button>
+            <button onclick="setGuideCategory('Rhetoric & Argumentation')" data-cat="Rhetoric & Argumentation"
+              class="cat-pill px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-paper-200 text-ink-800 hover:bg-paper-300 transition">
+              Rhetoric &amp; Argumentation
+            </button>
+          </div>
+
+          <!-- Search Input -->
+          <div class="relative w-full lg:w-72">
+            <input type="text" id="guideSearch" oninput="renderGuide()"
+              placeholder="Search rule, keyword, or example..."
+              class="w-full pl-9 pr-4 py-2 rounded-xl border border-paper-300 bg-white text-sm text-ink-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500" />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Helper Toolbar -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-paper-200 text-xs text-slate-600">
+          <span id="guideResultCount" class="font-medium">Showing all 25 writing rules</span>
+          <div class="flex items-center gap-3">
+            <button onclick="toggleAllCards(true)" class="text-ink-800 hover:text-amber-700 font-semibold underline underline-offset-2">
+              Expand All
+            </button>
+            <span>•</span>
+            <button onclick="toggleAllCards(false)" class="text-ink-800 hover:text-amber-700 font-semibold underline underline-offset-2">
+              Collapse All
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cards Container -->
+      <div id="guideCardsContainer" class="space-y-4">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- MODE 2: INTERACTIVE PRACTICE LAB VIEW                     -->
+    <!-- ========================================================= -->
+    <section id="practiceSection" class="hidden space-y-6">
+      <!-- Practice Configuration & Telemetry Bar -->
+      <div class="bg-paper-50 p-4 sm:p-5 rounded-2xl border border-paper-300 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-3">
+          <label for="practiceCategorySelect" class="text-xs font-bold uppercase tracking-wider text-slate-500">
+            Focus Area:
+          </label>
+          <select id="practiceCategorySelect" onchange="initPracticeDeck()"
+            class="px-3.5 py-2 rounded-xl border border-paper-300 bg-white text-sm font-semibold text-ink-900 focus:outline-none focus:ring-2 focus:ring-amber-500">
+            <option value="All">All 25 Mistakes (Full AP/College Drill)</option>
+            <option value="Punctuation & Syntax">Punctuation &amp; Syntax</option>
+            <option value="Grammar & Mechanics">Grammar &amp; Mechanics</option>
+            <option value="Style & Clarity">Style &amp; Clarity</option>
+            <option value="Rhetoric & Argumentation">Rhetoric &amp; Argumentation</option>
+          </select>
+
+          <button onclick="toggleShuffleMode()" id="shuffleToggleBtn"
+            class="px-3.5 py-2 rounded-xl border border-paper-300 bg-white hover:bg-paper-100 text-xs sm:text-sm font-semibold text-ink-800 flex items-center gap-1.5 transition">
+            <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span id="shuffleLabel">Order: Sequential (1–25)</span>
+          </button>
+        </div>
+
+        <!-- Streak & Reset Controls -->
+        <div class="flex items-center justify-between md:justify-end gap-4">
+          <div class="flex items-center gap-1.5 bg-amber-100/80 text-amber-900 px-3 py-1.5 rounded-lg border border-amber-300/70 text-xs font-bold">
+            <span>🔥 Streak:</span>
+            <span id="streakCounter">0</span>
+          </div>
+          <button onclick="resetPracticeProgress()"
+            class="text-xs font-semibold text-slate-500 hover:text-rose-600 underline underline-offset-2">
+            Reset Drill
+          </button>
+        </div>
+      </div>
+
+      <!-- Active Quiz Card Area -->
+      <div id="quizCardContainer" class="bg-paper-50 rounded-2xl border border-paper-300 shadow-sm overflow-hidden">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Missed Concepts Review Drawer (Appears if user has missed items) -->
+      <div id="missedSummaryBox" class="hidden bg-rose-50/80 border border-rose-200 rounded-2xl p-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <div>
+            <h3 class="font-serif font-bold text-rose-950 text-base">Concepts Flagged for Review</h3>
+            <p class="text-xs text-rose-800">Click any topic below to inspect the rule and examples in the Teaching Guide.</p>
+          </div>
+          <button onclick="practiceMissedOnly()"
+            class="px-3.5 py-2 rounded-lg bg-rose-700 hover:bg-rose-800 text-white text-xs font-semibold transition self-start sm:self-auto">
+            Drill Missed Questions Only
+          </button>
+        </div>
+        <div id="missedTagsContainer" class="flex flex-wrap gap-2"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast Notification Banner (Replaces alert/confirm) -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-ink-900 text-white px-4 py-3 rounded-xl shadow-lg border border-slate-700 text-sm font-medium flex items-center gap-2.5">
+      <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+      <span id="toastMessage">Notification</span>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-paper-200/70 border-t border-paper-300 py-5 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-600">
+      <p>Designed for 11th &amp; 12th Grade English, AP Language, AP Literature, and College Composition.</p>
+      <p class="font-medium text-ink-800">Editorial Reference &amp; Diagnostic Trainer</p>
+    </div>
+  </footer>
+
+  <script>
+    /**
+     * ============================================================================
+     * COMPREHENSIVE CURRICULUM DATASET: 25 UPPERCLASSMAN WRITING MISTAKES
+     * Each entry contains Teaching Guide content + a targeted Diagnostic Question.
+     * ============================================================================
+     */
+    const WRITING_MISTAKES = [
+      {
+        id: 1,
+        title: "Comma Splices",
+        category: "Punctuation & Syntax",
+        rule: "A comma splice occurs when two independent clauses (complete thoughts that could stand alone as sentences) are joined solely by a comma without a coordinating conjunction (FANBOYS: for, and, nor, but, or, yet, so). In college-level prose, comma splices signal a lack of syntactic control.",
+        before: "Gatsby throws extravagant parties every weekend, he hopes Daisy will wander in unannounced.",
+        after: "Gatsby throws extravagant parties every weekend; he hopes Daisy will wander in unannounced.",
+        whyWorks: "Replacing the comma with a semicolon properly joins two closely related independent clauses. Alternatively, you could add a coordinating conjunction (', for he hopes') or subordinate one clause ('because he hopes').",
+        quiz: {
+          prompt: "Identify the revision that best eliminates the comma splice in this literary analysis sentence:\n\n\"Shelley's Victor Frankenstein is obsessed with conquering mortality, he abandons his creation the moment it awakens.\"",
+          options: [
+            "Shelley's Victor Frankenstein is obsessed with conquering mortality, however, he abandons his creation the moment it awakens.",
+            "Shelley's Victor Frankenstein is obsessed with conquering mortality; nevertheless, he abandons his creation the moment it awakens.",
+            "Shelley's Victor Frankenstein is obsessed with conquering mortality he abandons his creation the moment it awakens.",
+            "Shelley's Victor Frankenstein is obsessed with conquering mortality, and abandoning his creation the moment it awakens."
+          ],
+          correctIndex: 1,
+          explanation: "Option B uses a semicolon followed by a conjunctive adverb ('nevertheless,') to link two independent clauses cleanly. Option A creates another comma splice using 'however', Option C creates a fused run-on, and Option D breaks parallelism."
+        }
+      },
+      {
+        id: 2,
+        title: "Run-On (Fused) Sentences",
+        category: "Punctuation & Syntax",
+        rule: "A run-on (or fused) sentence occurs when two or more independent clauses are jammed together with no punctuation or coordinating conjunction separating them. Long sentences are not necessarily run-ons—only sentences that improperly fuse independent clauses.",
+        before: "The Industrial Revolution accelerated urbanization across Britain factory workers endured hazardous twelve-hour shifts.",
+        after: "The Industrial Revolution accelerated urbanization across Britain, yet factory workers endured hazardous twelve-hour shifts.",
+        whyWorks: "Inserting a comma and the coordinating conjunction 'yet' establishes a clear logical contrast between the two complete thoughts while maintaining grammatical boundaries.",
+        quiz: {
+          prompt: "Which revision properly corrects the fused run-on sentence below?\n\n\"Modernist poets rejected traditional Victorian forms they experimented with fragmented syntax and stream-of-consciousness narration.\"",
+          options: [
+            "Modernist poets rejected traditional Victorian forms, experimenting with fragmented syntax and stream-of-consciousness narration.",
+            "Modernist poets rejected traditional Victorian forms, they experimented with fragmented syntax and stream-of-consciousness narration.",
+            "Modernist poets rejected traditional Victorian forms; and they experimented with fragmented syntax and stream-of-consciousness narration.",
+            "Modernist poets rejected traditional Victorian forms because of experimenting with fragmented syntax and stream-of-consciousness narration."
+          ],
+          correctIndex: 0,
+          explanation: "Option A converts the second independent clause into a participial phrase ('experimenting with...'), smoothly integrating the cause-and-effect relationship. Option B creates a comma splice, and Option C misuses a semicolon before a coordinating conjunction."
+        }
+      },
+      {
+        id: 3,
+        title: "Sentence Fragments (Dependent Clause Fragments)",
+        category: "Punctuation & Syntax",
+        rule: "A sentence fragment is an incomplete thought punctuated as a full sentence. In 11th and 12th grade writing, fragments most commonly occur when a dependent clause starting with a subordinating conjunction (although, whereas, because, since, while) is detached from its main clause.",
+        before: "Orwell warns readers about linguistic manipulation in politics. Because vague language allows leaders to disguise atrocities as noble policies.",
+        after: "Orwell warns readers about linguistic manipulation in politics because vague language allows leaders to disguise atrocities as noble policies.",
+        whyWorks: "Attaching the subordinate 'because' clause directly to the preceding independent clause completes the causal thought and eliminates the fragment.",
+        quiz: {
+          prompt: "Select the option that repairs the dependent clause fragment:\n\n\"Although Thoreau advocated civil disobedience against unjust laws. Many of his neighbors viewed his refusal to pay the poll tax as eccentric.\"",
+          options: [
+            "Although Thoreau advocated civil disobedience against unjust laws; many of his neighbors viewed his refusal to pay the poll tax as eccentric.",
+            "Although Thoreau advocated civil disobedience against unjust laws, many of his neighbors viewed his refusal to pay the poll tax as eccentric.",
+            "Thoreau advocated civil disobedience against unjust laws. Whereas many of his neighbors viewed his refusal to pay the poll tax as eccentric.",
+            "Advocating civil disobedience against unjust laws. Many of Thoreau's neighbors viewed his refusal to pay the poll tax as eccentric."
+          ],
+          correctIndex: 1,
+          explanation: "When a sentence begins with a dependent clause ('Although Thoreau...'), it must be joined to the main independent clause with a comma—never a period or a semicolon."
+        }
+      },
+      {
+        id: 4,
+        title: "Misplaced & Dangling Modifiers",
+        category: "Punctuation & Syntax",
+        rule: "A descriptive phrase (especially an introductory participial phrase) must immediately precede the exact noun it modifies. If the target noun is missing from the main clause, the modifier 'dangles,' creating unintended humor or confusion.",
+        before: "Walking through the desolate valley of ashes, the green light across the bay remained invisible to Nick.",
+        after: "Walking through the desolate valley of ashes, Nick could not see the green light across the bay.",
+        whyWorks: "The original sentence implies 'the green light' was walking through the valley of ashes. Placing 'Nick' immediately after the introductory phrase clarifies who is performing the action.",
+        quiz: {
+          prompt: "Which revision fixes the dangling modifier in this sentence?\n\n\"Published in 1949, George Orwell wrote Nineteen Eighty-Four as a chilling warning against totalitarian surveillance.\"",
+          options: [
+            "Published in 1949, a chilling warning against totalitarian surveillance was written by George Orwell in Nineteen Eighty-Four.",
+            "Published in 1949, Nineteen Eighty-Four serves as George Orwell's chilling warning against totalitarian surveillance.",
+            "George Orwell wrote Nineteen Eighty-Four, published in 1949 as a chilling warning against totalitarian surveillance by him.",
+            "Being published in 1949, George Orwell's chilling warning against totalitarian surveillance was Nineteen Eighty-Four."
+          ],
+          correctIndex: 1,
+          explanation: "Nineteen Eighty-Four was published in 1949—not George Orwell! Placing 'Nineteen Eighty-Four' directly after the participial modifier 'Published in 1949,' logically aligns the modifier with its subject."
+        }
+      },
+      {
+        id: 5,
+        title: "Faulty Parallelism",
+        category: "Punctuation & Syntax",
+        rule: "Items in a series, paired ideas, or elements linked by correlative conjunctions (not only... but also, both... and, either... or) must share the exact same grammatical structure (all nouns, all infinitives, all gerunds, or all clauses).",
+        before: "Frederick Douglass argues that slavery dehumanizes the enslaved, corrupts slaveholders, and is destroying the moral fabric of the nation.",
+        after: "Frederick Douglass argues that slavery dehumanizes the enslaved, corrupts slaveholders, and destroys the moral fabric of the nation.",
+        whyWorks: "Changing 'is destroying' to 'destroys' creates a crisp tricolon of three simple present-tense active verbs ('dehumanizes... corrupts... destroys'), maximizing rhetorical impact.",
+        quiz: {
+          prompt: "Choose the revision that establishes true parallel structure:\n\n\"Effective rhetorical analysis requires identifying the speaker's exigence, to analyze audience constraints, and evaluating stylistic choices.\"",
+          options: [
+            "Effective rhetorical analysis requires identifying the speaker's exigence, analyzing audience constraints, and evaluating stylistic choices.",
+            "Effective rhetorical analysis requires to identify the speaker's exigence, analyzing audience constraints, and the evaluation of stylistic choices.",
+            "Effective rhetorical analysis requires identifying the speaker's exigence, audience constraint analysis, and to evaluate stylistic choices.",
+            "Effective rhetorical analysis requires that you identify the speaker's exigence, analyzing audience constraints, and evaluating stylistic choices."
+          ],
+          correctIndex: 0,
+          explanation: "Option A aligns all three elements in the series as gerund phrases ('identifying...', 'analyzing...', 'evaluating...'), creating balanced, rhythmic academic prose."
+        }
+      },
+      {
+        id: 6,
+        title: "Pronoun-Antecedent Disagreement",
+        category: "Grammar & Mechanics",
+        rule: "A pronoun must match its antecedent in number. In formal academic prose, singular indefinite pronouns (everyone, everybody, each, either, neither, someone, a student) and collective nouns acting as a single unit (the committee, the jury, society) require singular pronouns.",
+        before: "Every citizen must examine their own conscience before blindly obeying state authority.",
+        after: "Citizens must examine their own consciences before blindly obeying state authority.",
+        whyWorks: "Because 'every citizen' is grammatically singular, pairing it with 'their' creates a number mismatch in formal writing. Pluralizing the subject to 'Citizens' allows natural plural pronouns ('their', 'consciences') without awkward 'his or her' phrasing.",
+        quiz: {
+          prompt: "Which sentence maintains strict formal pronoun-antecedent agreement?",
+          options: [
+            "Neither of the two senators could defend their voting record during the televised debate.",
+            "Each of the laboratory teams submitted their preliminary findings before Friday's deadline.",
+            "Every member of the constitutional convention brought his or her own regional priorities to Philadelphia.",
+            "When a reader encounters an unreliable narrator, they must question every detail of the plot."
+          ],
+          correctIndex: 2,
+          explanation: "'Every member' is singular, so 'his or her' agrees in number. In Options A, B, and D, singular indefinite pronouns ('Neither', 'Each', 'a reader') are mismatched with plural 'their/they'."
+        }
+      },
+      {
+        id: 7,
+        title: "Vague Pronoun Reference ('This', 'Which', 'It')",
+        category: "Grammar & Mechanics",
+        rule: "Pronouns like 'this', 'that', 'which', and 'it' must refer to a specific, unambiguous noun—never to an entire preceding idea or clause. In analytical essays, an unattended 'This' at the start of a sentence weakens precision; pair 'this' with a summarizing noun.",
+        before: "Macbeth murders King Duncan and frames the chamberlains, which demonstrates his rapid moral collapse.",
+        after: "Macbeth murders King Duncan and frames the chamberlains, a calculated betrayal that demonstrates his rapid moral collapse.",
+        whyWorks: "Replacing the broad 'which' with an appositive noun phrase ('a calculated betrayal that...') anchors the modifier to a concrete concept and elevates analytical vocabulary.",
+        quiz: {
+          prompt: "Select the clearest revision to eliminate the vague pronoun reference:\n\n\"Social media algorithms prioritize outrage-inducing headlines over nuanced journalism. This undermines democratic discourse.\"",
+          options: [
+            "Social media algorithms prioritize outrage-inducing headlines over nuanced journalism. It undermines democratic discourse.",
+            "Social media algorithms prioritize outrage-inducing headlines over nuanced journalism, which undermines democratic discourse.",
+            "Social media algorithms prioritize outrage-inducing headlines over nuanced journalism. This algorithmic bias undermines democratic discourse.",
+            "Social media algorithms prioritize outrage-inducing headlines over nuanced journalism. That undermines democratic discourse."
+          ],
+          correctIndex: 2,
+          explanation: "Adding a specific noun phrase after 'This' ('This algorithmic bias') eliminates ambiguity and reinforces the writer's analytical claim."
+        }
+      },
+      {
+        id: 8,
+        title: "Passive Voice Overuse",
+        category: "Style & Clarity",
+        rule: "In passive voice, the subject receives the action rather than performing it ('Mistakes were made' vs. 'Officials made mistakes'). While passive voice is useful in scientific lab reports, overusing it in humanities essays obscures agency and drains energy.",
+        before: "In 'Letter from Birmingham Jail,' white moderates are criticized by King for valuing order over justice.",
+        after: "In 'Letter from Birmingham Jail,' King criticizes white moderates for valuing order over justice.",
+        whyWorks: "Making 'King' the active subject performing the verb 'criticizes' cuts unnecessary words and foregrounds rhetorical agency.",
+        quiz: {
+          prompt: "Which revision transforms the weak passive construction into forceful active voice?",
+          options: [
+            "The symbol of the scarlet letter is transformed by Hester Prynne from a mark of shame into an emblem of resilience.",
+            "Hester Prynne transforms the symbol of the scarlet letter from a mark of shame into an emblem of resilience.",
+            "A transformation of the scarlet letter from a mark of shame into an emblem of resilience is achieved by Hester Prynne.",
+            "The scarlet letter was being transformed by Hester Prynne from a mark of shame into an emblem of resilience."
+          ],
+          correctIndex: 1,
+          explanation: "Option B places the character ('Hester Prynne') directly in the subject position with a vivid active verb ('transforms'), making the claim direct and authoritative."
+        }
+      },
+      {
+        id: 9,
+        title: "Subject-Verb Agreement with Intervening Phrases",
+        category: "Grammar & Mechanics",
+        rule: "A verb must agree in number with its true grammatical subject, ignoring prepositional or participial phrases (such as 'along with', 'as well as', 'of the data') that sit between the subject and verb.",
+        before: "The proliferation of digital surveillance technologies have sparked intense constitutional debates.",
+        after: "The proliferation of digital surveillance technologies has sparked intense constitutional debates.",
+        whyWorks: "The core subject is singular ('proliferation'), not the plural object of the preposition ('technologies'). Therefore, the singular verb 'has sparked' is required.",
+        quiz: {
+          prompt: "Choose the sentence with correct subject-verb agreement:",
+          options: [
+            "A series of unresolved economic crises were the primary catalyst for the empire's collapse.",
+            "The tone of Whitman's elegies, alongside his expansive cataloguing of American laborers, evoke profound grief.",
+            "Neither the principal investigators nor the lead statistician were able to replicate the anomaly.",
+            "The interplay between light and shadow in Rembrandt's portraits reveals the subject's inner psychological tension."
+          ],
+          correctIndex: 3,
+          explanation: "In Option D, the singular subject 'interplay' correctly takes the singular verb 'reveals'. In A, 'series' is singular ('was'); in B, 'tone' is singular ('evokes'); in C, the closer subject 'statistician' is singular ('was')."
+        }
+      },
+      {
+        id: 10,
+        title: "Semicolon vs. Colon Misuse",
+        category: "Punctuation & Syntax",
+        rule: "Use a semicolon (;) to join two closely related independent clauses. Use a colon (:) after a complete independent clause to introduce an explanation, amplification, list, or formal quotation. Never place a colon after a verb or preposition.",
+        before: "Miller's play explores three destructive forces in Salem: fear, greed, and vengeance, however, fear proves most potent.",
+        after: "Miller's play explores three destructive forces in Salem: fear, greed, and vengeance; however, fear proves most potent.",
+        whyWorks: "The colon follows a complete clause ('...in Salem') to introduce the three forces, while the semicolon properly precedes the conjunctive adverb 'however' to start a new independent clause.",
+        quiz: {
+          prompt: "Which sentence uses colons and semicolons with complete precision?",
+          options: [
+            "To succeed in AP Seminar, students must master: academic research, synthesis, and oral defense.",
+            "The author's thesis is unmistakable; unchecked technological ambition inevitably alienates humanity.",
+            "Toni Morrison's Beloved confronts a haunting truth: the trauma of slavery persists long after legal emancipation.",
+            "We visited three historic capitals during our research fellowship; Boston, Philadelphia, and Richmond."
+          ],
+          correctIndex: 2,
+          explanation: "Option C introduces an explanatory amplification after a full independent clause using a colon. Option A wrongly puts a colon after a verb ('master:'), Option B should use a colon rather than a semicolon to introduce a definition/explanation, and Option D misuses a semicolon before a simple list."
+        }
+      },
+      {
+        id: 11,
+        title: "Apostrophe Errors (Its vs. It's & Plurals)",
+        category: "Grammar & Mechanics",
+        rule: "Never use an apostrophe to form a regular plural noun. Remember that possessive pronouns (its, whose, theirs, yours, ours) NEVER take apostrophes; 'it's' always means 'it is' or 'it has,' and 'who's' always means 'who is.'",
+        before: "During the 1920's, the Harlem Renaissance reached it's cultural peak as artists reclaimed their heritage.",
+        after: "During the 1920s, the Harlem Renaissance reached its cultural peak as artists reclaimed their heritage.",
+        whyWorks: "Decades written as numerals ('1920s') are simple plurals and do not need an apostrophe, and the possessive pronoun 'its' requires no apostrophe.",
+        quiz: {
+          prompt: "Identify the sentence that uses apostrophes accurately:",
+          options: [
+            "The court's decision stripped the corporation of it's tax-exempt status.",
+            "Several critics' reviews praised the novel's intricate structure, even if it's ending divided readers.",
+            "The two witnesses' testimonies contradicted each other, raising doubts about whose telling the truth.",
+            "In Dickens's novels, London's foggy streets mirror society's moral blindness."
+          ],
+          correctIndex: 3,
+          explanation: "Option D correctly marks singular possessives ('Dickens's', 'London's', 'society's'). Options A and B confuse 'it's' (it is) with possessive 'its', and Option C confuses possessive 'whose' with 'who's' (who is)."
+        }
+      },
+      {
+        id: 12,
+        title: "Commonly Confused Words (Affect/Effect, Elicit/Illicit, Allude/Elude)",
+        category: "Grammar & Mechanics",
+        rule: "High-level diction fails when near-homophones are swapped. Key distinctions: 'affect' (usually a verb: to influence) vs. 'effect' (usually a noun: a result); 'elicit' (to draw out a response) vs. 'illicit' (illegal); 'allude' (to reference indirectly) vs. 'elude' (to evade); 'complement' (to complete) vs. 'compliment' (to praise).",
+        before: "The senator's speech was designed to illicit outrage, subtly eluding to historical grievances without offering solutions.",
+        after: "The senator's speech was designed to elicit outrage, subtly alluding to historical grievances without offering solutions.",
+        whyWorks: "'Elicit' means to provoke or draw out an emotional response, while 'alluding' means making an indirect reference.",
+        quiz: {
+          prompt: "Select the sentence in which every commonly confused word is used correctly:",
+          options: [
+            "The harsh winter weather had a devastating affect on the army's supply lines.",
+            "F. Scott Fitzgerald's restrained diction complements the elegiac tone of the final chapter.",
+            "Although the suspect tried to allude capture, investigators uncovered his elicit financial transfers.",
+            "The new tariff policy will effect domestic manufacturers before consumers notice any price shifts."
+          ],
+          correctIndex: 1,
+          explanation: "'Complements' (enhances/completes) is used accurately in B. In A, 'effect' (noun) is needed; in C, 'elude' (evade) and 'illicit' (illegal) were swapped; in D, 'affect' (verb) is required."
+        }
+      },
+      {
+        id: 13,
+        title: "Tense Shifts in Literary Analysis (Literary Present)",
+        category: "Rhetoric & Argumentation",
+        rule: "When analyzing literature, film, or art, always use the 'literary present tense' because works of art exist permanently in the present whenever they are read or viewed. Reserve past tense strictly for historical background outside the text.",
+        before: "In Act III, Hamlet hesitated to kill Claudius while he was praying because Hamlet believed Claudius's soul would go to heaven.",
+        after: "In Act III, Hamlet hesitates to kill Claudius while he is praying because Hamlet believes Claudius's soul will go to heaven.",
+        whyWorks: "Maintaining consistent present tense ('hesitates', 'is praying', 'believes') treats Shakespeare's text as an active, ongoing artistic artifact.",
+        quiz: {
+          prompt: "Which sentence correctly balances historical past tense with the literary present tense?",
+          options: [
+            "Written during the Cold War in 1953, Arthur Miller's The Crucible used the Salem witch trials to allegorize McCarthyism.",
+            "Written during the Cold War in 1953, Arthur Miller's The Crucible uses the Salem witch trials to allegorize McCarthyism.",
+            "Writing during the Cold War in 1953, Arthur Miller's The Crucible had used the Salem witch trials to allegorize McCarthyism.",
+            "Written during the Cold War in 1953, Arthur Miller's The Crucible uses the Salem witch trials to allegorized McCarthyism."
+          ],
+          correctIndex: 1,
+          explanation: "The historical composition happened in 1953 ('Written'), while the play's ongoing literary action ('uses') remains in the literary present tense."
+        }
+      },
+      {
+        id: 14,
+        title: "Dropped Quotes (Unintegrated Quotations)",
+        category: "Rhetoric & Argumentation",
+        rule: "Never drop a standalone quotation into a paragraph without introducing it or weaving it into your own syntax. Every quote requires a signal phrase, context, or seamless grammatical embedding so the reader knows who is speaking and why it matters.",
+        before: "Atticus Finch teaches Scout the importance of empathy early in the novel. \"You never really understand a person until you consider things from his point of view\" (Lee 39).",
+        after: "Atticus Finch teaches Scout the importance of empathy early in the novel, advising her that \"you never really understand a person until you consider things from his point of view\" (Lee 39).",
+        whyWorks: "Embedding the quotation directly into the writer's grammatical structure with 'advising her that...' creates fluid synthesis rather than an abrupt interruption.",
+        quiz: {
+          prompt: "Which option best integrates textual evidence into the analytical sentence?",
+          options: [
+            "Lady Macbeth questions her husband's masculinity. \"When you durst do it, then you were a man\" (1.7.49).",
+            "Lady Macbeth questions her husband's masculinity, taunting him that only \"when [he] durst do it\" was he truly \"a man\" (1.7.49).",
+            "Lady Macbeth questions her husband's masculinity, she says, \"When you durst do it, then you were a man\" (1.7.49).",
+            "\"When you durst do it, then you were a man\" (1.7.49). This quote shows Lady Macbeth questioning her husband's masculinity."
+          ],
+          correctIndex: 1,
+          explanation: "Option B weaves key phrases of the quote directly into the writer's own sentence syntax using brackets for pronoun consistency. Option A is a dropped quote, C is a comma splice, and D starts with an unanchored quote."
+        }
+      },
+      {
+        id: 15,
+        title: "Weak Thesis Statements (Fact/Summary vs. Arguable Claim)",
+        category: "Rhetoric & Argumentation",
+        rule: "An AP or college-level thesis cannot merely state a plot fact, announce a topic ('In this essay I will discuss...'), or list three random literary devices without purpose. It must make a defensible, nuanced claim that answers 'How?' and 'So what?'",
+        before: "In this essay, I will examine how Harper Lee uses symbolism, setting, and characterization in To Kill a Mockingbird.",
+        after: "Through the recurring motif of the mockingbird and the rigid social geography of Maycomb, Harper Lee exposes how entrenched racial prejudice corrupts institutional justice while challenging individuals to uphold moral courage.",
+        whyWorks: "The revised thesis replaces a mechanical announcement ('In this essay, I will...') with a specific, arguable interpretation connecting literary craft to thematic meaning.",
+        quiz: {
+          prompt: "Which statement functions as a strong, defensible AP/college-level thesis?",
+          options: [
+            "F. Scott Fitzgerald's The Great Gatsby is set in the 1920s and explores themes of wealth, class, and the American Dream.",
+            "In The Great Gatsby, Fitzgerald uses the green light, the valley of ashes, and Gatsby's parties as important symbols.",
+            "By contrasting the opulent illusion of Gatsby's West Egg parties with the barren desolation of the valley of ashes, Fitzgerald critiques the moral bankruptcy beneath the 1920s American Dream.",
+            "This paper will argue that Jay Gatsby's obsession with Daisy Buchanan ultimately leads to his tragic downfall."
+          ],
+          correctIndex: 2,
+          explanation: "Option C establishes a clear analytical mechanism ('By contrasting...') and an overarching thematic argument ('critiques the moral bankruptcy...'). Options A and D state obvious plot facts, and Option B lists symbols without explaining their meaning."
+        }
+      },
+      {
+        id: 16,
+        title: "Plot Summary Instead of Analysis",
+        category: "Rhetoric & Argumentation",
+        rule: "Your audience has already read the book. Never devote body paragraphs to retelling chronological events ('First X happens, then Y happens'). Instead, treat brief plot moments as evidence and spend 70–80% of your paragraph explaining how the author's choices create meaning.",
+        before: "In chapter five, Gatsby invites Nick and Daisy to his mansion and throws expensive shirts onto the bed, which makes Daisy cry into the fabric.",
+        after: "When Gatsby hurls his imported silk shirts onto the bed, his ostentatious display reduces romance to material accumulation, prompting Daisy's tears—not out of affection, but from the overwhelming weight of commodified desire.",
+        whyWorks: "Rather than merely recounting the scene, the revision interprets the psychological and thematic significance of the action ('reduces romance to material accumulation').",
+        quiz: {
+          prompt: "Which sentence demonstrates genuine literary analysis rather than plot summary?",
+          options: [
+            "After Oedipus discovers the truth about his parentage, he takes the brooches from Jocasta's gown and blinds himself.",
+            "Sophocles's decision to have Oedipus blind himself with Jocasta's brooches physically enacts his prior metaphorical blindness to truth and prophetic warning.",
+            "In Sophocles's tragedy Oedipus Rex, Tiresias warns Oedipus that he is the murderer he seeks, which makes Oedipus angry.",
+            "At the end of the play, Creon becomes ruler of Thebes and orders Oedipus to return inside the palace."
+          ],
+          correctIndex: 1,
+          explanation: "Option B connects a plot action ('blind himself') to authorial craft ('Sophocles's decision') and thematic irony ('metaphorical blindness'). The other choices simply recount what happens."
+        }
+      },
+      {
+        id: 17,
+        title: "Over-Reliance on 'To Be' & Weak Verbs",
+        category: "Style & Clarity",
+        rule: "Sentences padded with forms of 'to be' (is, am, are, was, were, being, been) plus nominalizations (nouns made from verbs, like 'is an indication of') feel sluggish. Replace weak linking constructions with vivid, precise analytical verbs (illustrates, undermines, catalyzes, juxtaposes).",
+        before: "There are many instances in the speech where Lincoln is making an appeal to shared national sacrifice.",
+        after: "Throughout his address, Lincoln appeals to shared national sacrifice to unify a fractured Union.",
+        whyWorks: "Eliminating the expletive 'There are... where' and the progressive 'is making an appeal' sharpens the sentence around the strong active verb 'appeals'.",
+        quiz: {
+          prompt: "Select the revision that replaces weak 'to be' phrasing with energetic, precise analytical verbs:",
+          options: [
+            "There is a stark contrast between the speaker's calm tone and the violent imagery that is present in the poem.",
+            "The speaker's calm tone is in stark contrast to the violent imagery that is used throughout the poem.",
+            "The speaker's measured, calm tone juxtaposes sharply with the poem's visceral, violent imagery.",
+            "It is clear that there is a sharp juxtaposition between the speaker's calm tone and the violent imagery."
+          ],
+          correctIndex: 2,
+          explanation: "Option C eliminates 'There is' and 'is used' in favor of the active analytical verb 'juxtaposes', cutting wordiness by nearly 40%."
+        }
+      },
+      {
+        id: 18,
+        title: "Wordiness, Redundancy & Inflated Diction ('Thesaurus Abuse')",
+        category: "Style & Clarity",
+        rule: "Sophisticated academic writing values clarity and precision—not bloated phrases ('due to the fact that', 'in today's modern society') or randomly swapped thesaurus synonyms that distort meaning. Cut deadwood and choose exact words.",
+        before: "Due to the fact that the protagonist was completely and totally devoid of any financial remuneration, he experienced extreme poverty.",
+        after: "Because the protagonist lacked any income, he endured severe poverty.",
+        whyWorks: "Replacing 'Due to the fact that' with 'Because', cutting redundant modifiers ('completely and totally'), and replacing clunky 'financial remuneration' with 'income' produces crisp, authoritative prose.",
+        quiz: {
+          prompt: "Which revision best eliminates redundancy and inflated diction without losing meaning?",
+          options: [
+            "In my personal opinion, the author utilizes an abundance of superfluous verbiage that negatively impacts reader comprehension.",
+            "The author's excessive wordiness obscures the central argument.",
+            "At this current point in time, contemporary scholars are in general consensus agreement regarding the manuscript's authenticity.",
+            "The final end conclusion of the committee was to postpone and delay the vote until a future later date."
+          ],
+          correctIndex: 1,
+          explanation: "Option B states the critique concisely in eight words. Option A uses 'personal opinion' and 'superfluous verbiage'; Option C uses 'current point in time' and 'consensus agreement'; Option D uses 'final end conclusion' and 'postpone and delay'."
+        }
+      },
+      {
+        id: 19,
+        title: "Informality & Colloquialisms in Academic Tone",
+        category: "Style & Clarity",
+        rule: "Academic essays require a formal, objective register. Avoid conversational fillers ('basically', 'kind of', 'a lot', 'stuff'), slang ('cringe', 'vibe', 'messed up'), contractions in formal papers, and rhetorical questions that sound chatty.",
+        before: "Basically, Holden Caulfield gets super annoyed because he thinks everyone around him is totally fake and doesn't care about anything real.",
+        after: "Holden Caulfield grows increasingly alienated because he perceives adult society as superficial and spiritually hollow.",
+        whyWorks: "Replacing colloquial intensifiers ('Basically', 'super', 'totally') and casual diction ('fake') with precise psychological descriptors ('alienated', 'superficial') establishes scholarly credibility.",
+        quiz: {
+          prompt: "Which sentence maintains an appropriate formal register for an AP or college research paper?",
+          options: [
+            "Shakespeare kind of messes with the audience's expectations by killing off the title character halfway through the play.",
+            "A lot of historians think the Treaty of Versailles was a huge deal because it totally wrecked Germany's economy.",
+            "By destabilizing Germany's postwar economy, the Treaty of Versailles inadvertently fueled the political extremism of the 1930s.",
+            "When you look at the data, it's pretty obvious that climate change is messing up coastal ecosystems big time."
+          ],
+          correctIndex: 2,
+          explanation: "Option C uses formal, objective academic vocabulary ('destabilizing', 'inadvertently fueled', 'political extremism'). The other options rely on slang ('kind of messes', 'a lot', 'huge deal', 'totally wrecked', 'big time')."
+        }
+      },
+      {
+        id: 20,
+        title: "Improper Hyphenation of Compound Modifiers",
+        category: "Punctuation & Syntax",
+        rule: "When two or more words act together as a single unit to modify a noun that follows them, hyphenate them ('a well-crafted argument', 'nineteenth-century literature'). Do NOT hyphenate when the modifier comes after the noun ('the argument was well crafted') or when the first word is an '-ly' adverb ('a widely accepted theory').",
+        before: "The nineteenth century novel offers a deeply-nuanced critique of fast paced industrial capitalism.",
+        after: "The nineteenth-century novel offers a deeply nuanced critique of fast-paced industrial capitalism.",
+        whyWorks: "'Nineteenth-century' and 'fast-paced' precede the nouns they modify and require hyphens, whereas 'deeply' ends in '-ly' and never takes a hyphen.",
+        quiz: {
+          prompt: "Select the sentence with completely accurate hyphenation:",
+          options: [
+            "The Pulitzer-Prize winning author delivered a thought provoking lecture on modern journalism.",
+            "The Pulitzer Prize-winning author delivered a thought-provoking lecture on modern journalism.",
+            "The Pulitzer Prize-winning author delivered a highly-thought-provoking lecture on modern journalism.",
+            "Her lecture on modern journalism was genuinely thought-provoking and well-researched."
+          ],
+          correctIndex: 1,
+          explanation: "Option B properly hyphenates 'Prize-winning' and 'thought-provoking' before their nouns. Option A misplaces the hyphen in 'Pulitzer-Prize', Option C hyphenates an '-ly' adverb ('highly-'), and Option D hyphenates 'well-researched' when it appears after the linking verb 'was'."
+        }
+      },
+      {
+        id: 21,
+        title: "Who vs. Whom (Subject vs. Object Case)",
+        category: "Grammar & Mechanics",
+        rule: "Use 'who' (or 'whoever') when the pronoun acts as the subject of a verb (test by substituting 'he/she/they'). Use 'whom' (or 'whomever') when it acts as the object of a verb or preposition (test by substituting 'him/her/them').",
+        before: "The playwright, whom many critics believed was past his prime, delivered a masterpiece.",
+        after: "The playwright, who many critics believed was past his prime, delivered a masterpiece.",
+        whyWorks: "Mentally set aside the parenthetical clause 'many critics believed': the pronoun is the subject of 'was past his prime' ('he was past his prime'), so subjective 'who' is required.",
+        quiz: {
+          prompt: "Choose the sentence that uses 'who' or 'whom' with grammatical accuracy:",
+          options: [
+            "The committee will award the fellowship to whomever submits the most compelling archival proposal.",
+            "Frederick Douglass, whom escaped slavery in Maryland, became the foremost abolitionist orator of his era.",
+            "To who should applicants address their letters of recommendation?",
+            "The diplomat whom the prime minister appointed to lead negotiations arrived in Geneva yesterday."
+          ],
+          correctIndex: 3,
+          explanation: "In Option D, the diplomat is the direct object of 'appointed' ('the prime minister appointed him'), so 'whom' is correct. Option A needs 'whoever' (subject of 'submits'), Option B needs 'who' (subject of 'escaped'), and Option C needs 'whom' (object of preposition 'To')."
+        }
+      },
+      {
+        id: 22,
+        title: "Unnecessary Shifts in Point of View ('You' Slippage)",
+        category: "Style & Clarity",
+        rule: "Formal analytical and argumentative essays should maintain consistent third-person point of view (one, readers, citizens, individuals, researchers). Avoid slipping into second-person 'you' or 'your,' which sounds conversational and presumes the reader's personal experience.",
+        before: "When a reader encounters Swift's 'A Modest Proposal,' you are initially shocked by his deadpan endorsement of cannibalism.",
+        after: "When readers encounter Swift's 'A Modest Proposal,' they are initially shocked by his deadpan endorsement of cannibalism.",
+        whyWorks: "Shifting from third-person 'a reader' to second-person 'you' breaks perspective; aligning both clauses in third-person plural ('readers... they') creates smooth, objective consistency.",
+        quiz: {
+          prompt: "Which revision corrects the jarring shift in point of view?",
+          options: [
+            "If an individual ignores historical context, you risk misinterpreting the speaker's rhetorical purpose.",
+            "When students rely exclusively on generative summaries, you forfeit the critical thinking developed through close reading.",
+            "When scholars examine primary letters alongside public speeches, they uncover discrepancies between private doubt and public certainty.",
+            "One must evaluate source credibility carefully; otherwise, you may inadvertently cite fabricated statistics."
+          ],
+          correctIndex: 2,
+          explanation: "Option C maintains steady third-person perspective ('scholars... they'). Options A, B, and D all shift mid-sentence from third-person nouns ('individual', 'students', 'One') to second-person 'you'."
+        }
+      },
+      {
+        id: 23,
+        title: "Lack of Smooth Transitions Between Paragraphs & Ideas",
+        category: "Rhetoric & Argumentation",
+        rule: "Strong paragraphs do not exist in isolation; each topic sentence should bridge logically from the preceding paragraph's idea to the new claim. Relying solely on mechanical markers ('First', 'Second', 'In conclusion') feels formulaic—use conceptual bridges that echo key ideas while advancing the argument.",
+        before: "Paragraph 1 ends: '...thus proving that fear silences dissent in Salem.'\nParagraph 2 begins: 'Another thing in the play is John Proctor's guilt about his affair.'",
+        after: "Paragraph 1 ends: '...thus proving that fear silences dissent in Salem.'\nParagraph 2 begins: 'While collective fear paralyzes the town from without, John Proctor's private guilt corrodes his moral authority from within.'",
+        whyWorks: "The transitional clause ('While collective fear paralyzes the town from without...') acknowledges the prior paragraph's concept before pivoting cleanly to Proctor's internal conflict.",
+        quiz: {
+          prompt: "Given a previous paragraph arguing that industrialization increased urban factory wages, which topic sentence provides the strongest conceptual transition to a paragraph about deteriorating living conditions?",
+          options: [
+            "Second, living conditions in industrial cities were very bad for workers.",
+            "Moving on to another topic, tenement housing lacked basic sanitation.",
+            "Although rising factory wages attracted millions to urban centers, those modest financial gains were quickly offset by hazardous, overcrowded tenement conditions.",
+            "In addition, people lived in crowded apartments with poor ventilation."
+          ],
+          correctIndex: 2,
+          explanation: "Option C uses a concessive subordinate clause ('Although rising factory wages...') to synthesize the previous paragraph's claim while introducing the counter-balancing point about living conditions."
+        }
+      },
+      {
+        id: 24,
+        title: "Overgeneralizations & Absolute Language",
+        category: "Rhetoric & Argumentation",
+        rule: "Academic argumentation thrives on nuance and qualification. Absolute claims using words like 'always', 'never', 'everyone', 'proves', or 'undoubtedly' are easily refuted by a single counterexample. Use measured qualifiers (frequently, suggests, illustrates, tends to, within this context).",
+        before: "Steinbeck's novel proves that capitalism always destroys human compassion and that wealthy landowners never care about migrant workers.",
+        after: "Through the Joad family's dispossession, Steinbeck suggests that unchecked corporate consolidation often erodes human empathy, pressuring landowners to prioritize profit over migrant welfare.",
+        whyWorks: "Replacing absolute words ('proves', 'always', 'never') with calibrated analytical verbs and qualifiers ('suggests', 'unchecked', 'often') makes the argument intellectually defensible.",
+        quiz: {
+          prompt: "Which claim demonstrates appropriate academic qualification and nuance?",
+          options: [
+            "Social media usage inevitably destroys adolescent attention spans and makes deep reading impossible for everyone.",
+            "Shakespeare's tragedies prove beyond any shadow of a doubt that ambition always leads to total moral ruin.",
+            "While digital platforms expand access to global news, algorithmic curation frequently reinforces confirmation bias among partisan audiences.",
+            "Every single Enlightenment philosopher rejected religious tradition in favor of pure scientific rationalism."
+          ],
+          correctIndex: 2,
+          explanation: "Option C uses measured qualification ('While...', 'frequently', 'among partisan audiences'). Options A, B, and D rely on indefensible absolutes ('inevitably', 'impossible for everyone', 'always', 'Every single')."
+        }
+      },
+      {
+        id: 25,
+        title: "Incorrect Citation Punctuation (MLA/APA Period Placement)",
+        category: "Punctuation & Syntax",
+        rule: "For short inline quotations in MLA and APA styles, close the quotation marks first, insert the parenthetical citation, and place the sentence-ending period AFTER the closing parenthesis. (Exception: block quotes of 4+ lines place the period before the citation). Question marks or exclamation points belonging to the original quote stay inside the quotation marks, followed by the citation and a final period.",
+        before: "Thoreau urges readers to prioritize conscience over conformity, advising them to \"march to the beat of a different drummer.\" (Thoreau 216)",
+        after: "Thoreau urges readers to prioritize conscience over conformity, advising them to \"march to the beat of a different drummer\" (Thoreau 216).",
+        whyWorks: "The parenthetical citation is part of the sentence's grammatical structure, so the closing period belongs outside the final parenthesis.",
+        quiz: {
+          prompt: "Which sentence follows proper MLA/APA inline citation punctuation rules?",
+          options: [
+            "Morrison writes that \"definitions belong to the definers, not the defined.\" (Morrison 225)",
+            "Morrison writes that \"definitions belong to the definers, not the defined\" (Morrison 225).",
+            "Morrison writes that \"definitions belong to the definers, not the defined (Morrison 225).\"",
+            "Morrison writes that \"definitions belong to the definers, not the defined\", (Morrison 225)."
+          ],
+          correctIndex: 1,
+          explanation: "Option B closes the quotation marks immediately after the quoted text, places the parenthetical citation next, and finishes the entire sentence with a single period after the closing parenthesis."
+        }
+      }
+    ];
+
+    /**
+     * ============================================================================
+     * APPLICATION STATE & PERSISTENCE (In-Memory with Safe LocalStorage Sync)
+     * ============================================================================
+     */
+    const state = {
+      mode: 'guide', // 'guide' | 'practice'
+      guideCategory: 'All',
+      expandedCards: new Set([1, 2]), // Expand first two cards by default for immediate clarity
+      masteredIds: new Set(),
+      // Practice Lab State
+      practiceCategory: 'All',
+      isShuffled: false,
+      deck: [],
+      currentIndex: 0,
+      selectedOption: null,
+      answeredCurrent: false,
+      quizStats: {
+        attempted: 0,
+        correct: 0,
+        streak: 0,
+        missedIds: new Set()
+      }
+    };
+
+    // Safely load saved progress if available
+    function loadSavedState() {
+      try {
+        const savedMastered = localStorage.getItem('wm_mastered_v1');
+        if (savedMastered) {
+          JSON.parse(savedMastered).forEach(id => state.masteredIds.add(id));
+        }
+      } catch (e) {
+        // Ignore storage errors in sandboxed iframes
+      }
+    }
+
+    function saveMasteredState() {
+      try {
+        localStorage.setItem('wm_mastered_v1', JSON.stringify([...state.masteredIds]));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    /**
+     * ============================================================================
+     * UI HELPERS & NAVIGATION
+     * ============================================================================
+     */
+    function showToast(message) {
+      const banner = document.getElementById('toastBanner');
+      const text = document.getElementById('toastMessage');
+      text.textContent = message;
+      banner.classList.remove('translate-y-20', 'opacity-0');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        banner.classList.add('translate-y-20', 'opacity-0');
+      }, 2800);
+    }
+
+    function updateHeaderTelemetry() {
+      const masteredCount = state.masteredIds.size;
+      document.getElementById('masteredCountBadge').textContent = masteredCount;
+      document.getElementById('masteredFraction').textContent = `${masteredCount} / 25`;
+
+      const { attempted, correct, streak } = state.quizStats;
+      const pct = attempted === 0 ? 0 : Math.round((correct / attempted) * 100);
+      document.getElementById('quizScoreBadge').textContent = `${pct}%`;
+      document.getElementById('quizScoreDetail').textContent = `${correct} / ${attempted}`;
+      document.getElementById('streakCounter').textContent = streak;
+    }
+
+    function switchMode(newMode) {
+      state.mode = newMode;
+      const guideSec = document.getElementById('guideSection');
+      const practiceSec = document.getElementById('practiceSection');
+      const tabGuide = document.getElementById('tabGuide');
+      const tabPractice = document.getElementById('tabPractice');
+
+      if (newMode === 'guide') {
+        guideSec.classList.remove('hidden');
+        practiceSec.classList.add('hidden');
+        tabGuide.className = "flex-1 sm:flex-none px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center justify-center gap-2 transition-colors bg-amber-500 text-ink-950 shadow-sm";
+        tabPractice.className = "flex-1 sm:flex-none px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center justify-center gap-2 transition-colors text-slate-300 hover:text-white hover:bg-ink-800";
+        renderGuide();
+      } else {
+        guideSec.classList.add('hidden');
+        practiceSec.classList.remove('hidden');
+        tabPractice.className = "flex-1 sm:flex-none px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center justify-center gap-2 transition-colors bg-amber-500 text-ink-950 shadow-sm";
+        tabGuide.className = "flex-1 sm:flex-none px-4 py-2.5 rounded-lg text-sm font-semibold flex items-center justify-center gap-2 transition-colors text-slate-300 hover:text-white hover:bg-ink-800";
+        if (state.deck.length === 0) {
+          initPracticeDeck();
+        } else {
+          renderPracticeQuestion();
+        }
+      }
+    }
+
+    function getCategoryBadgeClasses(category) {
+      switch (category) {
+        case 'Punctuation & Syntax':
+          return 'bg-indigo-100 text-indigo-800 border-indigo-200';
+        case 'Grammar & Mechanics':
+          return 'bg-sky-100 text-sky-800 border-sky-200';
+        case 'Style & Clarity':
+          return 'bg-amber-100 text-amber-900 border-amber-200';
+        case 'Rhetoric & Argumentation':
+          return 'bg-purple-100 text-purple-800 border-purple-200';
+        default:
+          return 'bg-slate-100 text-slate-800 border-slate-200';
+      }
+    }
+
+    /**
+     * ============================================================================
+     * MODE 1: TEACHING GUIDE RENDERING & INTERACTIONS
+     * ============================================================================
+     */
+    function setGuideCategory(cat) {
+      state.guideCategory = cat;
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = "cat-pill px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-ink-900 text-white transition";
+        } else {
+          btn.className = "cat-pill px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-paper-200 text-ink-800 hover:bg-paper-300 transition";
+        }
+      });
+      renderGuide();
+    }
+
+    function toggleCard(id) {
+      if (state.expandedCards.has(id)) {
+        state.expandedCards.delete(id);
+      } else {
+        state.expandedCards.add(id);
+      }
+      renderGuide();
+    }
+
+    function toggleAllCards(expand) {
+      const filtered = getFilteredMistakes();
+      if (expand) {
+        filtered.forEach(item => state.expandedCards.add(item.id));
+      } else {
+        filtered.forEach(item => state.expandedCards.delete(item.id));
+      }
+      renderGuide();
+    }
+
+    function toggleMastered(id, event) {
+      if (event) event.stopPropagation();
+      if (state.masteredIds.has(id)) {
+        state.masteredIds.delete(id);
+        showToast(`Unmarked Rule #${id}`);
+      } else {
+        state.masteredIds.add(id);
+        showToast(`Marked Rule #${id} as Mastered!`);
+      }
+      saveMasteredState();
+      updateHeaderTelemetry();
+      renderGuide();
+    }
+
+    function jumpToRuleInGuide(id) {
+      state.guideCategory = 'All';
+      document.getElementById('guideSearch').value = '';
+      setGuideCategory('All');
+      state.expandedCards.add(id);
+      switchMode('guide');
+
+      setTimeout(() => {
+        const el = document.getElementById(`mistake-card-${id}`);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          el.classList.add('ring-2', 'ring-amber-500');
+          setTimeout(() => el.classList.remove('ring-2', 'ring-amber-500'), 1800);
+        }
+      }, 80);
+    }
+
+    function getFilteredMistakes() {
+      const query = document.getElementById('guideSearch').value.trim().toLowerCase();
+      return WRITING_MISTAKES.filter(item => {
+        const matchesCat = state.guideCategory === 'All' || item.category === state.guideCategory;
+        if (!matchesCat) return false;
+        if (!query) return true;
+        return (
+          item.title.toLowerCase().includes(query) ||
+          item.rule.toLowerCase().includes(query) ||
+          item.before.toLowerCase().includes(query) ||
+          item.after.toLowerCase().includes(query) ||
+          String(item.id) === query
+        );
+      });
+    }
+
+    function renderGuide() {
+      const container = document.getElementById('guideCardsContainer');
+      const filtered = getFilteredMistakes();
+      document.getElementById('guideResultCount').textContent =
+        `Showing ${filtered.length} of ${WRITING_MISTAKES.length} writing rules`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-paper-50 border border-paper-300 rounded-2xl p-10 text-center">
+            <p class="font-serif text-lg font-bold text-ink-900">No matching writing rules found</p>
+            <p class="text-sm text-slate-600 mt-1">Try clearing your search filter or selecting "All 25 Mistakes."</p>
+            <button onclick="document.getElementById('guideSearch').value=''; setGuideCategory('All');"
+              class="mt-4 px-4 py-2 rounded-xl bg-ink-900 text-white text-xs font-semibold hover:bg-ink-800">
+              Reset Filters
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(item => {
+        const isExpanded = state.expandedCards.has(item.id);
+        const isMastered = state.masteredIds.has(item.id);
+        const catClass = getCategoryBadgeClasses(item.category);
+
+        return `
+          <article id="mistake-card-${item.id}"
+            class="bg-paper-50 rounded-2xl border ${isMastered ? 'border-emerald-300/90' : 'border-paper-300'} shadow-sm overflow-hidden card-transition">
+            <!-- Card Header (Clickable Accordion Trigger) -->
+            <div onclick="toggleCard(${item.id})"
+              class="p-4 sm:p-5 cursor-pointer flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-paper-100/70 transition-colors select-none">
+              <div class="flex items-start sm:items-center gap-3.5">
+                <span class="w-8 h-8 rounded-xl ${isMastered ? 'bg-emerald-600 text-white' : 'bg-ink-900 text-paper-50'} font-bold text-xs flex items-center justify-center shrink-0 mt-0.5 sm:mt-0">
+                  ${item.id}
+                </span>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h2 class="font-serif text-base sm:text-lg font-bold text-ink-900">${item.title}</h2>
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${catClass}">
+                      ${item.category}
+                    </span>
+                    ${isMastered ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-100 text-emerald-800 border border-emerald-200">✓ Mastered</span>` : ''}
+                  </div>
+                  ${!isExpanded ? `<p class="text-xs sm:text-sm text-slate-600 line-clamp-1 mt-1">${item.rule}</p>` : ''}
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 self-end sm:self-center shrink-0">
+                <button onclick="toggleMastered(${item.id}, event)"
+                  class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
+                    isMastered
+                      ? 'bg-emerald-50 text-emerald-800 border-emerald-300 hover:bg-emerald-100'
+                      : 'bg-white text-slate-700 border-paper-300 hover:bg-paper-200'
+                  }">
+                  ${isMastered ? 'Mastered' : 'Mark Mastered'}
+                </button>
+                <div class="w-8 h-8 rounded-lg bg-paper-200/80 flex items-center justify-center text-ink-800">
+                  <svg class="w-4 h-4 transform transition-transform duration-200 ${isExpanded ? 'rotate-180' : ''}"
+                    fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Expanded Pedagogical Breakdown -->
+            ${isExpanded ? `
+              <div class="px-4 sm:px-6 pb-6 pt-2 border-t border-paper-200 space-y-4 bg-white/60">
+                <!-- Rule Explanation -->
+                <div class="bg-paper-100/90 p-4 rounded-xl border border-paper-200">
+                  <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">The Rule &amp; Rhetorical Principle</div>
+                  <p class="text-sm sm:text-[15px] leading-relaxed text-ink-800">${item.rule}</p>
+                </div>
+
+                <!-- Before vs. After Comparison Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <!-- Flawed Example -->
+                  <div class="rounded-xl border border-rose-200 bg-rose-50/70 p-4 flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-rose-800 mb-2">
+                        <span class="w-2 h-2 rounded-full bg-rose-600"></span>
+                        <span>Before (Flawed Draft)</span>
+                      </div>
+                      <p class="font-serif text-sm leading-relaxed text-rose-950 whitespace-pre-line">"${item.before}"</p>
+                    </div>
+                  </div>
+
+                  <!-- Revised Example -->
+                  <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
+                        <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                        <span>After (Revised &amp; Polished)</span>
+                      </div>
+                      <p class="font-serif text-sm leading-relaxed text-emerald-950 whitespace-pre-line">"${item.after}"</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Why the Revision Works + Direct Practice Shortcut -->
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
+                  <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                    <strong class="text-ink-900">Why this works:</strong> ${item.whyWorks}
+                  </p>
+                  <button onclick="practiceSingleRule(${item.id})"
+                    class="shrink-0 px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300 text-xs font-bold transition flex items-center gap-1.5 self-start sm:self-center">
+                    <span>Test This Rule</span>
+                    <span>→</span>
+                  </button>
+                </div>
+              </div>
+            ` : ''}
+          </article>
+        `;
+      }).join('');
+    }
+
+    /**
+     * ============================================================================
+     * MODE 2: INTERACTIVE PRACTICE LAB LOGIC & RENDERING
+     * ============================================================================
+     */
+    function initPracticeDeck(customIds = null) {
+      const selectedCat = document.getElementById('practiceCategorySelect').value;
+      state.practiceCategory = selectedCat;
+
+      let pool = [];
+      if (customIds && customIds.length > 0) {
+        pool = WRITING_MISTAKES.filter(m => customIds.includes(m.id));
+      } else if (selectedCat === 'All') {
+        pool = [...WRITING_MISTAKES];
+      } else {
+        pool = WRITING_MISTAKES.filter(m => m.category === selectedCat);
+      }
+
+      if (state.isShuffled && !customIds) {
+        for (let i = pool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [pool[i], pool[j]] = [pool[j], pool[i]];
+        }
+      }
+
+      state.deck = pool;
+      state.currentIndex = 0;
+      state.selectedOption = null;
+      state.answeredCurrent = false;
+      renderPracticeQuestion();
+    }
+
+    function toggleShuffleMode() {
+      state.isShuffled = !state.isShuffled;
+      document.getElementById('shuffleLabel').textContent = state.isShuffled
+        ? 'Order: Randomized'
+        : 'Order: Sequential (1–25)';
+      initPracticeDeck();
+      showToast(state.isShuffled ? 'Deck shuffled for diagnostic challenge' : 'Deck sorted sequentially');
+    }
+
+    function practiceSingleRule(id) {
+      switchMode('practice');
+      initPracticeDeck([id]);
+    }
+
+    function practiceMissedOnly() {
+      const missedArr = [...state.quizStats.missedIds];
+      if (missedArr.length === 0) return;
+      initPracticeDeck(missedArr);
+      showToast(`Loaded ${missedArr.length} missed concept(s) for targeted review`);
+    }
+
+    function resetPracticeProgress() {
+      state.quizStats = {
+        attempted: 0,
+        correct: 0,
+        streak: 0,
+        missedIds: new Set()
+      };
+      updateHeaderTelemetry();
+      renderMissedSummary();
+      initPracticeDeck();
+      showToast('Practice Lab statistics reset');
+    }
+
+    function submitQuizAnswer(optionIndex) {
+      if (state.answeredCurrent) return;
+
+      const currentItem = state.deck[state.currentIndex];
+      const isCorrect = optionIndex === currentItem.quiz.correctIndex;
+
+      state.selectedOption = optionIndex;
+      state.answeredCurrent = true;
+      state.quizStats.attempted += 1;
+
+      if (isCorrect) {
+        state.quizStats.correct += 1;
+        state.quizStats.streak += 1;
+        state.quizStats.missedIds.delete(currentItem.id);
+        // Automatically mark rule as mastered when answered correctly in practice
+        if (!state.masteredIds.has(currentItem.id)) {
+          state.masteredIds.add(currentItem.id);
+          saveMasteredState();
+        }
+      } else {
+        state.quizStats.streak = 0;
+        state.quizStats.missedIds.add(currentItem.id);
+      }
+
+      updateHeaderTelemetry();
+      renderMissedSummary();
+      renderPracticeQuestion();
+    }
+
+    function nextPracticeQuestion() {
+      if (state.currentIndex < state.deck.length - 1) {
+        state.currentIndex += 1;
+        state.selectedOption = null;
+        state.answeredCurrent = false;
+        renderPracticeQuestion();
+      } else {
+        renderDeckCompleteScreen();
+      }
+    }
+
+    function prevPracticeQuestion() {
+      if (state.currentIndex > 0) {
+        state.currentIndex -= 1;
+        state.selectedOption = null;
+        state.answeredCurrent = false;
+        renderPracticeQuestion();
+      }
+    }
+
+    function renderMissedSummary() {
+      const box = document.getElementById('missedSummaryBox');
+      const tagsContainer = document.getElementById('missedTagsContainer');
+      const missedArr = [...state.quizStats.missedIds];
+
+      if (missedArr.length === 0) {
+        box.classList.add('hidden');
+        return;
+      }
+
+      box.classList.remove('hidden');
+      tagsContainer.innerHTML = missedArr.map(id => {
+        const item = WRITING_MISTAKES.find(m => m.id === id);
+        if (!item) return '';
+        return `
+          <button onclick="jumpToRuleInGuide(${item.id})"
+            class="px-3 py-1.5 rounded-lg bg-white hover:bg-rose-100 text-rose-900 border border-rose-300 text-xs font-semibold flex items-center gap-1.5 transition">
+            <span>#${item.id} ${item.title}</span>
+            <span class="text-rose-600">↗</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderPracticeQuestion() {
+      const container = document.getElementById('quizCardContainer');
+      if (!state.deck || state.deck.length === 0) return;
+
+      const item = state.deck[state.currentIndex];
+      const q = item.quiz;
+      const progressPct = Math.round(((state.currentIndex + 1) / state.deck.length) * 100);
+      const catClass = getCategoryBadgeClasses(item.category);
+      const letters = ['A', 'B', 'C', 'D'];
+
+      // Hide specific mistake title before answering so the student must diagnose the issue themselves
+      const headerLabel = state.answeredCurrent
+        ? `Concept #${item.id}: ${item.title}`
+        : `Diagnostic Challenge ${state.currentIndex + 1} of ${state.deck.length}`;
+
+      container.innerHTML = `
+        <!-- Top Progress Bar -->
+        <div class="w-full bg-paper-200 h-2">
+          <div class="bg-amber-500 h-2 transition-all duration-300" style="width: ${progressPct}%"></div>
+        </div>
+
+        <div class="p-5 sm:p-8 space-y-6">
+          <!-- Question Meta Header -->
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-ink-900 text-white">
+                Question ${state.currentIndex + 1} / ${state.deck.length}
+              </span>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold border ${catClass}">
+                ${item.category}
+              </span>
+            </div>
+            <span class="text-xs font-semibold ${state.answeredCurrent ? 'text-amber-800' : 'text-slate-500'}">
+              ${headerLabel}
+            </span>
+          </div>
+
+          <!-- Prompt Box -->
+          <div class="bg-white p-5 rounded-xl border border-paper-300 shadow-inner">
+            <p class="font-serif text-base sm:text-lg leading-relaxed text-ink-900 whitespace-pre-line">${q.prompt}</p>
+          </div>
+
+          <!-- Multiple Choice Options -->
+          <div class="space-y-3">
+            ${q.options.map((opt, idx) => {
+              let btnStyle = "bg-white hover:bg-paper-100 border-paper-300 text-ink-900";
+              let badgeStyle = "bg-paper-200 text-ink-800";
+              let statusIcon = "";
+
+              if (state.answeredCurrent) {
+                if (idx === q.correctIndex) {
+                  btnStyle = "bg-emerald-50 border-emerald-500 text-emerald-950 ring-1 ring-emerald-500";
+                  badgeStyle = "bg-emerald-600 text-white";
+                  statusIcon = `<span class="text-xs font-bold text-emerald-700 shrink-0">✓ Correct</span>`;
+                } else if (idx === state.selectedOption) {
+                  btnStyle = "bg-rose-50 border-rose-400 text-rose-950";
+                  badgeStyle = "bg-rose-600 text-white";
+                  statusIcon = `<span class="text-xs font-bold text-rose-700 shrink-0">✕ Your Choice</span>`;
+                } else {
+                  btnStyle = "bg-paper-50 border-paper-200 text-slate-400 opacity-75";
+                  badgeStyle = "bg-paper-200 text-slate-400";
+                }
+              }
+
+              return `
+                <button onclick="submitQuizAnswer(${idx})" ${state.answeredCurrent ? 'disabled' : ''}
+                  class="w-full text-left p-4 rounded-xl border transition-all flex items-start justify-between gap-3 ${btnStyle} ${!state.answeredCurrent ? 'cursor-pointer active:scale-[0.99]' : 'cursor-default'}">
+                  <div class="flex items-start gap-3.5">
+                    <span class="w-7 h-7 rounded-lg font-bold text-xs flex items-center justify-center shrink-0 mt-0.5 ${badgeStyle}">
+                      ${letters[idx]}
+                    </span>
+                    <span class="text-sm sm:text-[15px] leading-relaxed font-medium">${opt}</span>
+                  </div>
+                  ${statusIcon}
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- Immediate Pedagogical Feedback Panel -->
+          ${state.answeredCurrent ? `
+            <div class="rounded-xl p-5 border ${state.selectedOption === q.correctIndex ? 'bg-emerald-50/90 border-emerald-300' : 'bg-amber-50/90 border-amber-300'} space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="text-sm font-bold ${state.selectedOption === q.correctIndex ? 'text-emerald-900' : 'text-amber-950'}">
+                    ${state.selectedOption === q.correctIndex ? 'Excellent Work! Rule Mastered.' : 'Diagnostic Feedback:'}
+                  </span>
+                  <span class="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-white/80 border border-black/10 text-ink-900">
+                    Rule #${item.id}: ${item.title}
+                  </span>
+                </div>
+                <button onclick="jumpToRuleInGuide(${item.id})"
+                  class="text-xs font-bold text-ink-900 hover:text-amber-700 underline underline-offset-2">
+                  Review Rule #${item.id} in Teaching Guide →
+                </button>
+              </div>
+              <p class="text-sm leading-relaxed text-ink-800">${q.explanation}</p>
+            </div>
+          ` : ''}
+
+          <!-- Bottom Navigation Controls -->
+          <div class="flex items-center justify-between pt-4 border-t border-paper-200">
+            <button onclick="prevPracticeQuestion()" ${state.currentIndex === 0 ? 'disabled' : ''}
+              class="px-4 py-2.5 rounded-xl border border-paper-300 bg-white text-xs sm:text-sm font-semibold text-ink-800 hover:bg-paper-100 disabled:opacity-40 disabled:pointer-events-none transition">
+              ← Previous
+            </button>
+
+            <button onclick="nextPracticeQuestion()"
+              class="px-5 py-2.5 rounded-xl bg-ink-900 hover:bg-ink-800 text-white text-xs sm:text-sm font-semibold shadow-sm transition flex items-center gap-2">
+              <span>${state.currentIndex === state.deck.length - 1 ? 'Finish Session' : (state.answeredCurrent ? 'Next Question' : 'Skip Question')}</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderDeckCompleteScreen() {
+      const container = document.getElementById('quizCardContainer');
+      const { attempted, correct } = state.quizStats;
+      const pct = attempted === 0 ? 0 : Math.round((correct / attempted) * 100);
+
+      container.innerHTML = `
+        <div class="p-8 sm:p-12 text-center space-y-5">
+          <div class="w-16 h-16 rounded-2xl bg-amber-100 text-amber-700 mx-auto flex items-center justify-center text-2xl font-bold border border-amber-300">
+            🎓
+          </div>
+          <div>
+            <h2 class="font-serif text-2xl font-bold text-ink-900">Practice Set Complete!</h2>
+            <p class="text-sm text-slate-600 mt-1 max-w-md mx-auto">
+              You have completed this diagnostic set. Review your accuracy below or revisit flagged concepts in the Teaching Guide.
+            </p>
+          </div>
+
+          <div class="inline-flex items-center gap-6 bg-white px-6 py-4 rounded-2xl border border-paper-300 shadow-sm">
+            <div>
+              <div class="text-2xl font-bold text-ink-900">${pct}%</div>
+              <div class="text-xs text-slate-500 font-medium">Session Accuracy</div>
+            </div>
+            <div class="h-8 w-px bg-paper-300"></div>
+            <div>
+              <div class="text-2xl font-bold text-emerald-700">${state.masteredIds.size} / 25</div>
+              <div class="text-xs text-slate-500 font-medium">Total Rules Mastered</div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+            <button onclick="initPracticeDeck()"
+              class="px-5 py-2.5 rounded-xl bg-ink-900 hover:bg-ink-800 text-white text-sm font-semibold transition">
+              Restart Current Set
+            </button>
+            ${state.quizStats.missedIds.size > 0 ? `
+              <button onclick="practiceMissedOnly()"
+                class="px-5 py-2.5 rounded-xl bg-rose-700 hover:bg-rose-800 text-white text-sm font-semibold transition">
+                Drill Missed Questions (${state.quizStats.missedIds.size})
+              </button>
+            ` : ''}
+            <button onclick="switchMode('guide')"
+              class="px-5 py-2.5 rounded-xl border border-paper-300 bg-white hover:bg-paper-100 text-ink-900 text-sm font-semibold transition">
+              Return to Teaching Guide
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    /**
+     * ============================================================================
+     * INITIALIZATION
+     * ============================================================================
+     */
+    window.addEventListener('DOMContentLoaded', () => {
+      loadSavedState();
+      updateHeaderTelemetry();
+      renderGuide();
+    });
+  </script>
+</body>
+</html>
